@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Vida Gamer VIP</title>
+<link rel="stylesheet" href="./src/css/style.css">
+</head>
+
+<body>
+
+<h1>🔥 Vida Gamer VIP</h1>
+
+<div class="box" id="inicio">
+    <input id="nome" placeholder="Seu nome">
+    <button onclick="iniciar()">Começar</button>
+</div>
+
+<div id="jogo" style="display:none;">
+
+    <div class="box" id="status"></div>
+
+    <div class="box">
+        <h3>📅 Agenda / Check-in</h3>
+        <button onclick="checkin()">✔ Treinei Hoje</button>
+        <p id="streak"></p>
+    </div>
+
+    <div class="box" id="menu"></div>
+
+    <div class="box">
+        <p id="msg"></p>
+        <div style="background:#222;">
+            <div id="barra"></div>
+        </div>
+        <button onclick="acao()">Ação</button>
+    </div>
+
+</div>
+
+<script src="./src/js/script.js"></script>
+</body>
+</html>
